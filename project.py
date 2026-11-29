@@ -116,4 +116,27 @@ ITEMS = {
     "tip": "Must be brought to designated drop-off location which TRU does not offer."
   },
 }
+
+def normalize_item(text):
+  """Return text in lowercase with extra spaces removed."""
+  return " ".join(text.lower().split())
+  
+def find_item(text):
+  """Return the item's info from dictionary or None if it is not found in dictionary."""
+  name = normalize_item(text):
+  return ITEMS.get(name)
+
+def get_category(text):
+  """Return the item's disposal category, or None if it is not found in dictionary."""
+  item = find_item(text)
+  if item is None: 
+    return None
+  return item["category"]
+
+def get_disposal_tip(text):
+  """Return the item's disposal tip, or a message if it is not found in dictionary."""
+  item = find_item(text)
+  if item is None:
+    return "Sorry, I do not know that item yet."
+  return item["tip"]
     
