@@ -24,4 +24,4 @@ def test_get_category():
 def test_get_disposal_tip():
   """Check tips for known and unkown items."""
   assert "sticker" in get_disposal_tip("banana peel")
-  assert "don't know" in get_disposal_tip("broken glass")
+  assert "do not know" in get_disposal_tip("broken glass")
