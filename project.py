@@ -127,7 +127,7 @@ def normalize_item(text):
   
 def find_item(text):
   """Return the item's info from dictionary or None if it is not found in dictionary."""
-  name = normalize_item(text):
+  name = normalize_item(text)
   return ITEMS.get(name)
 
 def get_category(text):
