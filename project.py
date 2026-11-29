@@ -107,6 +107,10 @@ ITEMS = {
     "category": "garbage",
     "tip": "Verify if any contents can be put in compost."
   },
+  "gum": {
+    "category": "garbage",
+    "tip": "Cannot be composted although technically food."
+  },
   "battery": {
     "category": "special disposal",
     "tip": "Must be brought to designated drop-off location which TRU does not offer."
