@@ -19,7 +19,7 @@ def test_get_category():
   """Check categories for known and unknown items."""
   assert get_category("banana peel") == "compost"
   assert get_category("pop can") == "refundable"
-  assert get_category("broken glass") == is None
+  assert get_category("broken glass") is None
 
 def test_get_disposal_tip():
   """Check tips for known and unkown items."""
