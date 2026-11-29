@@ -1,2 +1,2 @@
 # comp1110
-# Added "refundable" as a fifth category of disposal locations, so now have garbage, recycling, compost, special disposal and refundable. 
+# EcoSort, "Insert app link here", Makayla, Luke, Malik, "Insert repo link here".
