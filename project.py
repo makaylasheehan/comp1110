@@ -144,3 +144,25 @@ def get_disposal_tip(text):
     return "Sorry, I do not know that item yet."
   return item["tip"]
     
+
+quiz_data = [
+  {
+    "question": "What bin does a plastic water bottle go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does a pop can go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Special Disposal"],
+    "answer": "A"
+  },
+]
+
+def generate_question()
+
+def check_answer()
+
+def calculate_score()
+
+def suggest_alternative()
+
