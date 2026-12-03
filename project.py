@@ -166,3 +166,42 @@ def calculate_score()
 
 def suggest_alternative()
 
+def validate_choice (choice,valid_choices):
+   """Check whether the user's choice is valid."""
+   choice = choice.strip()
+   if choice in valid_choices:
+     return True
+   else:
+     return False
+
+def get_feedback(score, total):
+  """Return feedback based on the user's quiz score."""
+  if total == 0:
+     return "No quiz completed yet."
+  percentage = (score / total)*100
+   
+  if percentage ==100:
+    return "Excellent work!"
+  elif percentage >= 80:
+    return "Great job!"
+  elif percentage >=50:
+      return "Good effort! Keep practicing."
+  else:
+      return "Keep learning about waste sorting."
+
+
+def display_summary(score, total):
+  """Display the user's quiz results and feedback."""
+  print("\n--- Quiz Summary---")
+  if total == 0:
+    print("No quiz completed yet")
+  else:
+    percentage = (score/total)*100
+    print("Total questions:", total)
+    print("Correct answers:",score)
+    print("Incorrect answers:",total-score)
+    print("Percentage:",round(percentage,2),"%")
+    print("Feedback:", get_feedback(score, total))
+    
+ 
+
