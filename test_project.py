@@ -3,6 +3,9 @@ from project import (
   find_item,
   get_category,
   get_disposal_tip,
+  validate_choice,
+  get_feedback,
+  display_summary,
 )
 
 def test_normalize_item():
@@ -25,3 +28,43 @@ def test_get_disposal_tip():
   """Check tips for known and unkown items."""
   assert "sticker" in get_disposal_tip("banana peel")
   assert "do not know" in get_disposal_tip("broken glass")
+
+def test_validate_choice():
+  """Check valid and invalid user choices."""
+  valid_choices =["1","2","3","4","5"]
+  
+  assert validate_choice("1", valid_choices) == True
+  assert validate_choice("5", valid_choices) == True
+  assert validate_choice("8", valid_choices) == False
+  assert validate_choice("", valid_choices) == False
+  assert validate_choice(" 2 ", valid_choices) == True
+
+def test_get_feedback():
+  """Check feedback for different quiz scores."""
+  assert get_feedback(5,5) == "Excellent work!"
+  assert get_feedback(4,5) == "Great job!"
+  assert get_feedback(3,5) == "Good effort! Keep practicing."
+  assert get_feedback(1,5) == "Keep learning about waste sorting."
+  assert get_feedback(0,0) == "No quiz completed yet."
+
+def test_display_summary(capsys):
+  """Check that the correct quiz summary is displayed."""
+  display_summary(4,5)
+  
+  captured = capsys.readouterr()
+  assert"Total questions: 5" in captured.out
+  assert"Correct answers: 4" in captured.out
+  assert"Incorrect answers: 1" in captured.out
+  assert"Percentage: 80.0 %" in captured.out
+  assert"Great job!" in captured.out
+  
+
+  
+
+
+
+
+
+
+
+
