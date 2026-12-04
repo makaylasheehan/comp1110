@@ -158,11 +158,22 @@ quiz_data = [
   },
 ]
 
-def generate_question()
+def generate_question():
+  if question is None:
+    question = random.choice(quiz_data)
+    print(question["question"])
+    for option in question["options"]:
+      print(" " + option)
+    return question
 
-def check_answer()
+def check_answer():
+  return user_input.strip().upper() == question["answer"].upper
 
-def calculate_score()
+def calculate_score():
+  total = len(results)
+  if total == 0:
+    return 0,0,0
+  correct = sum(1 for r in results if r)
 
 def suggest_alternative()
 
