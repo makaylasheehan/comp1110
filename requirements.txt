@@ -1,1 +1,1 @@
-
+# No external libraries needed; standard library only
