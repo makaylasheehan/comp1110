@@ -21,6 +21,7 @@ Why a dictionary here, why a list there, what you tried first and abandoned.
 This is the section I read most closely. Explain your reasoning, not just your
 structure.
 A dictionary was used to hold all of the items since it was necessary for the item database to have items paired up with a category and a tip. Tuples, sets, or lists would not work for this since they don't have the ability to have this key-value relationship. Since it is a dictionary, the program is also capable of searching for an item by name instead of having to look through the list one by one. To further enhance the success of this dictionary, all items are held as completely lowercase with no added spaces on each end. Since a user may not put in an item name in this exact format, we decided to add a function that would strip away any capital letters or unnecessary spaces to make it all uniform. This was done using the normalize_item() function directly after the dictionary. 
+
 One problem that we discovered is that although all generic and most common items that users would need access to were added, some items still may not exist in our dictionary. To ensure that the code would not crash when this arises, find_item() returns None if the item does not exist instead of crashing or causing an error. Furthermore, get_category() and get_disposal_tip() both check for None first, to make sure the code doesn't crash following an unknown item entry. 
 
 ## How to run it 
@@ -32,9 +33,13 @@ pytest test_project.py
 
 ## Known limitations 
 What it does not handle yet. Saying so scores better than staying quiet about it. 
+Since a dictionary or any type of list for that matter is limited to the amount of items you add to it, any items that may not be as common or are more specific do not appear in the database. We took items from the City of Kamloops waste management website that we thought to be the most useful, but due to the shear amount of possible items, there are some that will return "None" to the user. 
 
 ## Individual contributions
 Name - which functions they wrote
+Luke - normalize_item(), find_item(), get_category(), get_disposal_tip(), and the ITEMS dictionary. 
+Makayla - 
+Malik -
 
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
