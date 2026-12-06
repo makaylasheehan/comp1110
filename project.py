@@ -174,8 +174,13 @@ def calculate_score():
   if total == 0:
     return 0,0,0
   correct = sum(1 for r in results if r)
+  percent = round(correst / total * 100, 1)
+  return correct, total percent
 
-def suggest_alternative()
+def suggest_alternative():
+  tip = question.get("alternative","Try a reusable option next time.")
+  print("Tip:" + tip)
+  return tip
 
 def validate_choice (choice,valid_choices):
    """Check whether the user's choice is valid."""
