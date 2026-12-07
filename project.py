@@ -285,7 +285,7 @@ quiz_data = [
   },
 ]
 
-def generate_question():
+def generate_question(question):
   ''' picks random question from dict'''
     question = random.choice(quiz_data)
     print(question["question"])
@@ -293,7 +293,7 @@ def generate_question():
       print(" " + option)
     return question
 
-def check_answer():
+def check_answer(question, user_input):
   ''' returns true if input is the same as answer'''
   return user_input.strip().upper() == question["answer"].strip().upper()
 
@@ -306,7 +306,7 @@ def calculate_score(results):
   percent = round(correst / total * 100, 1)
   return correct, total, percent
 
-def suggest_alternative():
+def suggest_alternative(question):
   ''' gives a hint to the correct answer'''
   correct = question['answer']
   options = question['options']
@@ -316,4 +316,16 @@ def suggest_alternative():
     return f'Not quite the answer comes after {choice}'
   return f'Not quite the answer comes before {choice}'
 
-
+def run_quiz(quiz_data, num_question=5):
+''' runs quiz, gives hints and reports score '''
+results = []
+for i in range(num_question):
+  question = generate_question(quiz_data)
+  answer = input(" ")
+  correct = check_answer(question, answer)
+  results.append(correct)
+  if not correct:
+    print(suggest_alternative(question))
+correct, total, percent = calculate_score(results)
+print(f'You got {correct} out of {toatl} ({percent})')
+return results
