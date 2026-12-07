@@ -291,7 +291,7 @@ def generate_question(question):
   print(question["question"])
   for option in question["options"]:
     print(" " + option)
-    return question
+  return question
 
 def check_answer(question, user_input):
   ''' returns true if input is the same as answer'''
