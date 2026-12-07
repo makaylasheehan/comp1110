@@ -192,7 +192,7 @@ def display_summary(score, total):
     print("Feedback:", get_feedback(score, total))
     
 import random
-quiz_data = [
+QUIZ_DATA = [
   {
     "question": "What bin does a plastic water bottle go into?",
     "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
@@ -295,7 +295,10 @@ def generate_question(question):
 
 def check_answer(question, user_input):
   ''' returns true if input is the same as answer'''
-  return user_input.strip().upper() == question["answer"].strip().upper()
+  letter = user_input.strip().upper()
+    if "." in letter:
+        letter = letter.split(".", 1)[0]
+    return letter == question["answer"].strip().upper()
 
 def calculate_score(results):
   ''' calculates correct, total and percent right from results '''
@@ -317,15 +320,67 @@ def suggest_alternative(question):
   return f'Not quite the answer comes before {choice}'
 
 def run_quiz(quiz_data, num_question=5):
-''' runs quiz, gives hints and reports score '''
-results = []
-for i in range(num_question):
-  question = generate_question(quiz_data)
-  answer = input(" ")
-  correct = check_answer(question, answer)
-  results.append(correct)
-  if not correct:
-    print(suggest_alternative(question))
-correct, total, percent = calculate_score(results)
-print(f'You got {correct} out of {total} ({percent})')
-return results
+  ''' runs quiz, gives hints and reports score '''
+  num_question = min(num_question, len(quiz_data))
+    questions = random.sample(quiz_data, num_question)
+    results = []
+
+    for question in questions:
+        generate_question(question)
+
+        while True:
+            answer = input("Your answer: ")
+            choice = answer.strip().upper()
+            valid_choices = [
+                option.split(".", 1)[0].strip()
+                for option in question["options"]
+            ]
+
+            if validate_choice(choice, valid_choices):
+                break
+            print("Please enter a valid letter.")
+
+        correct = check_answer(question, answer)
+        results.append(correct)
+
+        if not correct:
+            print(suggest_alternative(question, answer))
+
+    correct, total, percent = calculate_score(results)
+    print(f"You got {correct} out of {total} ({percent:.1f}%).")
+    display_summary(correct, total)
+    return results
+
+def main():
+    """Let the user look up an item, take the quiz, or exit."""
+    while True:
+        print("\n--- Waste Sorting Helper ---")
+        print("1. Look up an item's disposal information")
+        print("2. Take the quiz")
+        print("3. Exit")
+
+        choice = input("Choose an option: ").strip()
+
+        if choice == "1":
+            item_name = input("Enter the item name: ")
+            item = find_item(item_name)
+
+            if item is None:
+                print(get_disposal_tip(item_name))
+            else:
+                print("Category:", item["category"])
+                print("Tip:", item["tip"])
+
+        elif choice == "2":
+            run_quiz(quiz_data)
+
+        elif choice == "3":
+            print("Goodbye!")
+            break
+
+        else:
+            print("Please choose 1, 2, or 3.")
+
+
+if __name__ == "__main__":
+    main()
