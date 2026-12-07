@@ -157,13 +157,93 @@ def get_disposal_tip(text):
 quiz_data = [
   {
     "question": "What bin does a plastic water bottle go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Special Disposal"],
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "A"
   },
   {
     "question": "What bin does a pop can go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Special Disposal"],
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "A"
+  },
+  {
+    "question": "What bin does a glass bottle go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does a juice box go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does an apple core go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a banana peel go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a tea bag go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a paper napkin go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a yogurt container go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a cardboard box go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a paper bag go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a starbucks cup go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a piece of gum go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a food wrapper go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a plastic cutlery go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a plastic bag go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a battery go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "E"
+  },
+  {
+    "question": "What bin does an electronic device go into?",
+    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
   },
 ]
 
