@@ -195,102 +195,102 @@ import random
 quiz_data = [
   {
     "question": "What bin does a plastic water bottle go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "A"
   },
   {
     "question": "What bin does a pop can go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "A"
   },
   {
     "question": "What bin does a glass bottle go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "A"
   },
   {
     "question": "What bin does a juice box go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "A"
   },
   {
     "question": "What bin does an apple core go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "B"
   },
   {
     "question": "What bin does a banana peel go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "B"
   },
   {
     "question": "What bin does a tea bag go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "B"
   },
   {
     "question": "What bin does a paper napkin go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "B"
   },
   {
     "question": "What bin does a yogurt container go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "D"
   },
   {
     "question": "What bin does a cardboard box go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "D"
   },
   {
     "question": "What bin does a paper bag go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "D"
   },
   {
     "question": "What bin does a starbucks cup go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "D"
   },
   {
     "question": "What bin does a piece of gum go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "C"
   },
   {
     "question": "What bin does a food wrapper go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "C"
   },
   {
     "question": "What bin does a plastic cutlery go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "C"
   },
   {
     "question": "What bin does a plastic bag go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "C"
   },
   {
     "question": "What bin does a battery go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
     "answer": "E"
   },
   {
     "question": "What bin does an electronic device go into?",
-    "options": ["A. Refunadble", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
-    "answer": "C"
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "E"
   },
 ]
 
 def generate_question(question):
   ''' picks random question from dict'''
-    question = random.choice(quiz_data)
-    print(question["question"])
-    for option in question["options"]:
-      print(" " + option)
+  question = random.choice(quiz_data)
+  print(question["question"])
+  for option in question["options"]:
+    print(" " + option)
     return question
 
 def check_answer(question, user_input):
@@ -303,7 +303,7 @@ def calculate_score(results):
   correct = sum(1 for r in results if r)
   if total == 0:
     return correct, total, 0
-  percent = round(correst / total * 100, 1)
+  percent = round(correct / total * 100, 1)
   return correct, total, percent
 
 def suggest_alternative(question):
@@ -327,5 +327,5 @@ for i in range(num_question):
   if not correct:
     print(suggest_alternative(question))
 correct, total, percent = calculate_score(results)
-print(f'You got {correct} out of {toatl} ({percent})')
+print(f'You got {correct} out of {total} ({percent})')
 return results
