@@ -6,11 +6,12 @@ from project import (
   validate_choice,
   get_feedback,
   display_summary,
+  QUIZ_DATA,
   generate_question,
   check_answer,
   calculate_score,
   suggest_alternative,
-  run_quiz,
+  run_quiz
 )
 
 def test_normalize_item():
@@ -67,7 +68,12 @@ def test_generate_question:
 
 def test_check_answer:
 
-def test_calculate_score:
+def test_calculate_score():
+  assert calculate_score([]) == (0, 0, 0)
+  assert calculate_score([True, True, True]) == (3, 3, 100)
+  assert calculate_score([True, False, True, False]) == (2, 4, 50)
+  assert calculate_score([False, False]) == (0, 2, 0)
+  assert calculate_score([False, True, True]) == (2, 3, 67)
 
 def test_suggest_alternative:
 
