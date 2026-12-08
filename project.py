@@ -287,7 +287,7 @@ QUIZ_DATA = [
 
 def generate_question(question):
   ''' picks random question from dict'''
-  question = random.choice(quiz_data)
+  question = random.choice(QUIZ_DATA)
   print(question["question"])
   for option in question["options"]:
     print(" " + option)
@@ -309,10 +309,12 @@ def calculate_score(results):
   percent = round(correct / total * 100, 1)
   return correct, total, percent
 
-def suggest_alternative(question):
+def suggest_alternative(question, user_input):
   ''' gives a hint to the correct answer'''
-  correct = question['answer']
-  options = question['options']
+choice = user_input.strip().upper().split(".", 1)[0]  
+correct = question['answer'].strip().upper()
+options = question['options']
+
   if choice not in options:
     return f'Try picking a letter from your list of options'
   if options.index(choice) < options.index(correct):
@@ -372,7 +374,7 @@ def main():
                 print("Tip:", item["tip"])
 
         elif choice == "2":
-            run_quiz(quiz_data)
+            run_quiz(QUIZ_DATA)
 
         elif choice == "3":
             print("Goodbye!")
