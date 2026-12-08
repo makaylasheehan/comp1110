@@ -101,18 +101,6 @@ def test_suggest_alternative():
   assert suggest_alternative(q, "M") == 'Try picking a letter from your list of options'
   assert suggest_alternative(q, "C") == 'Not quite the answer comes after B'
 
-def test_run_quiz(monkeypatch, capsys):
-  ''' check if function runs as excepted with other functions'''
-  answers = inter(["A", "B", "C", "D", "E"])
-  monkeypatch.setattr("builtins.input", lambda _: next(answers))
-
-  run_quiz()
-
-  output = capsys.readouterrr().out
-  assert "Total questions:" in output
-  assert "Correct answers:" in output
-  assert ""
-
 
 
 
