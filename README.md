@@ -39,7 +39,7 @@ Since a dictionary or any type of list for that matter is limited to the amount 
 Name - which functions they wrote
 Luke - normalize_item(), find_item(), get_category(), get_disposal_tip(), and the ITEMS dictionary. 
 Makayla - generate_question(), check_answer(), calculate_score(), suggest_alternative(), run_quiz and QUIZ_DATA dictionary
-Malik -
+Malik - validate_choice(), get_feedback(), display_summary(), corresponding pytest tests, and main menu integration.
 
 ## Sources
 Any external code, tutorial, or documentation you drew on, and where it is used.
