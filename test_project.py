@@ -93,19 +93,11 @@ def test_calculate_score():
 def test_suggest_alternative():
   q = QUIZ_DATA[4]
   assert suggest_alternative(q, "B") == None
-  assert suggest_alternative(q, "A") == 
-  assert suggest_alternative(q, "M") ==
-  assert suggest_alternative(q, "C") == 
+  assert suggest_alternative(q, "A") == 'Not quite the answer comes before B'
+  assert suggest_alternative(q, "M") == 'Try picking a letter from your list of options'
+  assert suggest_alternative(q, "C") == 'Not quite the answer comes after B'
 
 def test_run_quiz():
-   
-  
-
-  
-
-
-
-
 
 
 
