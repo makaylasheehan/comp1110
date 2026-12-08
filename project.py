@@ -1,333 +1,355 @@
-import random
-
 ITEMS = {
-    "plastic water bottle": {
-        "category": "refundable",
-        "tip": "Empty liquid, recycle with cap on.",
-    },
-    "pop can": {
-        "category": "refundable",
-        "tip": "Empty liquid and rinse.",
-    },
-    "glass bottle": {
-        "category": "refundable",
-        "tip": "Empty liquid, rinse, re-cap.",
-    },
-    "juice box": {
-        "category": "refundable",
-        "tip": "Place straw in garbage if plastic, compost if paper.",
-    },
-    "apple core": {
-        "category": "compost",
-        "tip": "Accepted in curbside compost bins; remove produce sticker.",
-    },
-    "banana peel": {
-        "category": "compost",
-        "tip": "Accepted in curbside compost bins; remove produce sticker.",
-    },
-    "stone fruit pit": {
-        "category": "compost",
-        "tip": "Accepted in curbside compost bins.",
-    },
-    "muffin wrapper": {
-        "category": "compost",
-        "tip": "Leftover crumbs are accepted.",
-    },
-    "tea bag": {
-        "category": "compost",
-        "tip": "Remove any plastic tags.",
-    },
-    "vegetable scraps": {
-        "category": "compost",
-        "tip": "Remove any stickers.",
-    },
-    "egg shell": {
-        "category": "compost",
-        "tip": "Crush to save space.",
-    },
-    "bones from meat": {
-        "category": "compost",
-        "tip": "Examples include chicken bones, fish bones, or drumsticks.",
-    },
-    "paper napkins": {
-        "category": "compost",
-        "tip": "Most napkins can go in compost rather than garbage.",
-    },
-    "leftover food": {
-        "category": "compost",
-        "tip": "Remove plastic wrap or foil and scrape food into the compost bin.",
-    },
+  "plastic water bottle": {
+    "category": "refundable",
+    "tip": "Empty liquid, recycle with cap on.",
+  },
+  "pop can": {
+    "category": "refundable",
+    "tip": "Empty liquid and rinse.",
+  },
+  "glass bottle": {
+    "category": "refundable",
+    "tip": "Empty liquid, rinse, re-cap.",
+  },
+  "juice box": {
+    "category": "refundable",
+    "tip": "Place straw in garbage if plastic, compost if paper."
+  },
+  "apple core": {
+    "category": "compost",
+    "tip": "Accepted in curbside compost bins as well, remove produce sticker.",
+  },
+  "banana peel": {
+    "category": "compost",
+    "tip": "Accepted in curbside compost bins as well, remove produce sticker.", 
+  },
+  "stone fruit pit": {
+    "category": "compost",
+    "tip": "Accepted in curbside compost bins as well.",
+  },
+  "muffin wrapper": {
+    "category": "compost",
+    "tip": "Leftover crumbs accepted."
+  },
+  "tea bag": {
+    "category": "compost",
+    "tip": "Remove any plastic tags."
+  },
+  "vegetable scraps": {
+    "category": "compost",
+    "tip": "Remove any stickers."
+  },
+  "egg shell": {
+    "category": "compost",
+    "tip": "Crush to save space."
+  },
+  "bones from meat": {
+    "category": "compost",
+    "tip": "Examples include chicken bones, fish bones, or drumsticks."
+  },
+  "paper napkins": {
+    "category": "compost",
+    "tip": "Most napkins can go in compost rather then garbage."
+  },
+  "leftover food": {
+    "category": "compost",
+    "tip": "Remove any plastic wrap or foil and scrape into compost bin."
+  },
     "milk carton": {
-        "category": "recycling",
-        "tip": "Empty liquid, rinse, re-cap.",
-    },
-    "yogurt container": {
-        "category": "recycling",
-        "tip": "Rinse; put the plastic covering in garbage.",
-    },
-    "cardboard box": {
-        "category": "recycling",
-        "tip": "Collapse it to save space.",
-    },
-    "paper bag": {
-        "category": "recycling",
-        "tip": "Remove non-recyclable material and collapse it.",
-    },
-    "paper": {
-        "category": "recycling",
-        "tip": "Remove staples first.",
-    },
-    "tim hortons cups": {
-        "category": "recycling",
-        "tip": "Dump out leftover liquid.",
-    },
-    "starbucks cups": {
-        "category": "recycling",
-        "tip": "Dump out leftover liquid.",
-    },
-    "coffee cup sleeves": {
-        "category": "recycling",
-        "tip": "Fold to take up less space.",
-    },
-    "chip bag": {
-        "category": "garbage",
-        "tip": "Dump leftover chips into compost.",
-    },
-    "food wrapper": {
-        "category": "garbage",
-        "tip": "Plastic or foil wrappers cannot be recycled.",
-    },
-    "used paper towel": {
-        "category": "garbage",
-        "tip": "Compost only if no chemicals or contaminants are present.",
-    },
-    "plastic cutlery": {
-        "category": "garbage",
-        "tip": "Put leftover food in compost.",
-    },
-    "plastic bag": {
-        "category": "garbage",
-        "tip": "Check whether any contents can be composted.",
-    },
-    "gum": {
-        "category": "garbage",
-        "tip": "It cannot be composted even though it is technically food.",
-    },
-    "battery": {
-        "category": "special disposal",
-        "tip": (
-            "Bring it to a designated drop-off location; "
-            "TRU does not offer one."
-        ),
-    },
-    "electronics": {
-        "category": "special disposal",
-        "tip": (
-            "Bring it to a designated drop-off location; "
-            "TRU does not offer one."
-        ),
-    },
+    "category": "recycling",
+    "tip": "Empty liquid, rinse, re-cap.",
+  },
+  "yogurt container": {
+    "category": "recycling",
+    "tip": "Rinse, throw plastic covering in garbage."
+  },
+  "cardboard box": {
+    "category": "recycling",
+    "tip": "Collapse to its smallest form to save space."
+  },
+  "paper bag": {
+    "category": "recycling",
+    "tip": "Remove any non-recyclable material and collapse to save space."
+  },
+  "paper": {
+    "category": "recycling",
+    "tip": "Remove any staples first."
+  },
+  "tim hortons cups": {
+    "category": "recycling",
+    "tip": "Dump out leftover liquid."
+  },
+  "starbucks cups": {
+    "category": "recycling",
+    "tip": "Dump out leftover liquid."
+  },
+  "coffee cup sleeves": {
+    "category": "recycling",
+    "tip": "Fold to take up less space."
+  },
+  "chip bag": {
+    "category": "garbage",
+    "tip": "Dump leftover chips into compost."
+  },
+  "food wrapper": {
+    "category": "garbage",
+    "tip": "Plastic or foil wrappers can't be recycled."
+  },
+  "used paper towel": {
+    "category": "garbage",
+    "tip": "Can be put in compost if chemicals are not present."
+  },
+  "plastic cutlery": {
+    "category": "garbage",
+    "tip": "Put any leftover food in compost."
+  },
+  "plastic bag": {
+    "category": "garbage",
+    "tip": "Verify if any contents can be put in compost."
+  },
+  "gum": {
+    "category": "garbage",
+    "tip": "Cannot be composted although technically food."
+  },
+  "battery": {
+    "category": "special disposal",
+    "tip": (
+      "Must be brought to designated drop-off location, "
+      "which TRU does not offer."
+    ),
+  },
+  "electronics": {
+    "category": "special disposal",
+    "tip": (
+      "Must be brought to designated drop-off location, "
+      "which TRU does not offer."
+    ),
+  },
 }
 
-
-QUIZ_DATA = [
-    {
-        "question": "What bin does a plastic water bottle go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "A",
-    },
-    {
-        "question": "What bin does a pop can go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "A",
-    },
-    {
-        "question": "What bin does a glass bottle go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "A",
-    },
-    {
-        "question": "What bin does an apple core go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "B",
-    },
-    {
-        "question": "What bin does a banana peel go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "B",
-    },
-    {
-        "question": "What bin does a yogurt container go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "D",
-    },
-    {
-        "question": "What bin does a cardboard box go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "D",
-    },
-    {
-        "question": "What bin does a food wrapper go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "C",
-    },
-    {
-        "question": "What bin does a plastic bag go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "C",
-    },
-    {
-        "question": "What bin does a battery go into?",
-        "options": ["A. Refundable", "B. Compost", "C. Garbage",
-                    "D. Recycling", "E. Special Disposal"],
-        "answer": "E",
-    },
-]
-
-
 def normalize_item(text):
-    """Return lowercase text with extra whitespace removed."""
-    return " ".join(text.lower().split())
+  """Return text in lowercase with extra spaces removed."""
+  return " ".join(text.lower().split())
 
 
 def find_item(text):
-    """Return item information or None if it is not found."""
-    return ITEMS.get(normalize_item(text))
+  """Return the item's info from dictionary or None if it is not found in dictionary."""
+  name = normalize_item(text)
+  return ITEMS.get(name)
 
 
 def get_category(text):
-    """Return an item's disposal category or None."""
-    item = find_item(text)
-    return item["category"] if item is not None else None
+  """Return the item's disposal category, or None if it is not found in dictionary."""
+  item = find_item(text)
+  if item is None: 
+    return None
+  return item["category"]
 
 
 def get_disposal_tip(text):
-    """Return an item's disposal tip or an unknown-item message."""
-    item = find_item(text)
-    if item is None:
-        return "Sorry, I do not know that item yet."
-    return item["tip"]
+  """Return the item's disposal tip, or a message if it is not found in dictionary."""
+  item = find_item(text)
+  if item is None:
+    return "Sorry, I do not know that item yet."
+  return item["tip"]
+    
 
-
-def validate_choice(choice, valid_choices):
-    """Return whether choice is a valid quiz option letter."""
-    choice = choice.strip().upper()
-    choice = choice.split(".", 1)[0]
-    return choice in valid_choices
-
+def validate_choice (choice,valid_choices):
+   """Check whether the user's choice is valid."""
+   choice = choice.strip()
+   if choice in valid_choices:
+     return True
+   else:
+     return False
 
 def get_feedback(score, total):
-    """Return feedback for a quiz score."""
-    if total == 0:
-        return "No quiz completed yet."
-
-    percentage = score / total * 100
-
-    if percentage == 100:
-        return "Excellent work!"
-    if percentage >= 80:
-        return "Great job!"
-    if percentage >= 50:
-        return "Good effort! Keep practicing."
-    return "Keep learning about waste sorting."
+  """Return feedback based on the user's quiz score."""
+  if total == 0:
+     return "No quiz completed yet."
+  percentage = (score / total)*100
+   
+  if percentage ==100:
+    return "Excellent work!"
+  elif percentage >= 80:
+    return "Great job!"
+  elif percentage >=50:
+      return "Good effort! Keep practicing."
+  else:
+      return "Keep learning about waste sorting."
 
 
 def display_summary(score, total):
-    """Display the user's quiz results."""
-    print("\n--- Quiz Summary ---")
-
-    if total == 0:
-        print("No quiz completed yet.")
-        return
-
-    percentage = score / total * 100
+  """Display the user's quiz results and feedback."""
+  print("\n--- Quiz Summary---")
+  if total == 0:
+    print("No quiz completed yet")
+  else:
+    percentage = (score/total)*100
     print("Total questions:", total)
-    print("Correct answers:", score)
-    print("Incorrect answers:", total - score)
-    print("Percentage:", round(percentage, 2), "%")
+    print("Correct answers:",score)
+    print("Incorrect answers:",total-score)
+    print("Percentage:",round(percentage,2),"%")
     print("Feedback:", get_feedback(score, total))
+    
+import random
+QUIZ_DATA = [
+  {
+    "question": "What bin does a plastic water bottle go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does a pop can go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does a glass bottle go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does a juice box go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "A"
+  },
+  {
+    "question": "What bin does an apple core go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a banana peel go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a tea bag go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a paper napkin go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "B"
+  },
+  {
+    "question": "What bin does a yogurt container go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a cardboard box go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a paper bag go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a starbucks cup go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "D"
+  },
+  {
+    "question": "What bin does a piece of gum go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a food wrapper go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a plastic cutlery go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a plastic bag go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "C"
+  },
+  {
+    "question": "What bin does a battery go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "E"
+  },
+  {
+    "question": "What bin does an electronic device go into?",
+    "options": ["A. Refundable", "B. Compost", "C. Garbage", "D. Recycling", "E. Special Disposal"],
+    "answer": "E"
+  },
+]
 
-
-def display_question(question):
-    """Display a quiz question and its options."""
-    print(question["question"])
-    for option in question["options"]:
-        print(" " + option)
-
+def generate_question(question):
+  ''' picks random question from dict'''
+  question = random.choice(quiz_data)
+  print(question["question"])
+  for option in question["options"]:
+    print(" " + option)
+  return question
 
 def check_answer(question, user_input):
-    """Return whether the user's answer matches the correct answer."""
+  ''' returns true if input is the same as answer'''
     letter = user_input.strip().upper()
-    letter = letter.split(".", 1)[0]
+    if "." in letter:
+        letter = letter.split(".", 1)[0]
     return letter == question["answer"].strip().upper()
 
-
 def calculate_score(results):
-    """Return correct count, total count, and percentage."""
-    total = len(results)
-    correct = sum(results)
-    percentage = round(correct / total * 100, 1) if total else 0
-    return correct, total, percentage
+  ''' calculates correct, total and percent right from results '''
+  total = len(results)
+  correct = sum(1 for r in results if r)
+  if total == 0:
+    return correct, total, 0
+  percent = round(correct / total * 100, 1)
+  return correct, total, percent
 
+def suggest_alternative(question):
+  ''' gives a hint to the correct answer'''
+  correct = question['answer']
+  options = question['options']
+  if choice not in options:
+    return f'Try picking a letter from your list of options'
+  if options.index(choice) < options.index(correct):
+    return f'Not quite the answer comes after {choice}'
+  return f'Not quite the answer comes before {choice}'
 
-def suggest_alternative(question, choice):
-    """Return a hint for an incorrect answer."""
-    choice = choice.strip().upper().split(".", 1)[0]
-    correct = question["answer"].strip().upper()
-
-    if choice not in ["A", "B", "C", "D", "E"]:
-        return "Try picking a letter from the available options."
-
-    if choice < correct:
-        return f"Not quite. The answer comes after {choice}."
-    if choice > correct:
-        return f"Not quite. The answer comes before {choice}."
-    return "Not quite. Check the remaining options."
-
-
-def run_quiz(quiz_data, num_questions=5):
-    """Run a quiz and return the list of correct/incorrect results."""
-    num_questions = min(num_questions, len(quiz_data))
-    questions = random.sample(quiz_data, num_questions)
+def run_quiz(quiz_data, num_question=5):
+  ''' runs quiz, gives hints and reports score '''
+    num_question = min(num_question, len(quiz_data))
+    questions = random.sample(quiz_data, num_question)
     results = []
 
     for question in questions:
-        display_question(question)
-
-        valid_choices = [
-            option.split(".", 1)[0].strip()
-            for option in question["options"]
-        ]
+        generate_question(question)
 
         while True:
             answer = input("Your answer: ")
-            if validate_choice(answer, valid_choices):
+            choice = answer.strip().upper()
+            valid_choices = [
+                option.split(".", 1)[0].strip()
+                for option in question["options"]
+            ]
+
+            if validate_choice(choice, valid_choices):
                 break
             print("Please enter a valid letter.")
 
         correct = check_answer(question, answer)
         results.append(correct)
 
-        if correct:
-            print("Correct!")
-        else:
+        if not correct:
             print(suggest_alternative(question, answer))
-            print("Correct answer:", question["answer"])
 
-    correct, total, percentage = calculate_score(results)
-    print(f"You got {correct} out of {total} ({percentage:.1f}%).")
+    correct, total, percent = calculate_score(results)
+    print(f"You got {correct} out of {total} ({percent:.1f}%).")
     display_summary(correct, total)
     return results
-
 
 def main():
     """Let the user look up an item, take the quiz, or exit."""
@@ -350,7 +372,7 @@ def main():
                 print("Tip:", item["tip"])
 
         elif choice == "2":
-            run_quiz(QUIZ_DATA)
+            run_quiz(quiz_data)
 
         elif choice == "3":
             print("Goodbye!")
