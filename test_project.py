@@ -6,6 +6,11 @@ from project import (
   validate_choice,
   get_feedback,
   display_summary,
+  generate_question,
+  check_answer,
+  calculate_score,
+  suggest_alternative,
+  run_quiz,
 )
 
 def test_normalize_item():
@@ -57,6 +62,17 @@ def test_display_summary(capsys):
   assert"Incorrect answers: 1" in captured.out
   assert"Percentage: 80.0 %" in captured.out
   assert"Great job!" in captured.out
+
+def test_generate_question:
+
+def test_check_answer:
+
+def test_calculate_score:
+
+def test_suggest_alternative:
+
+def test_run_quiz:
+   
   
 
   
