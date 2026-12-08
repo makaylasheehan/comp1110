@@ -286,8 +286,7 @@ QUIZ_DATA = [
 ]
 
 def generate_question(question):
-  ''' picks random question from dict'''
-  question = random.choice(QUIZ_DATA)
+  ''' displays question from dict and returns'''
   print(question["question"])
   for option in question["options"]:
     print(" " + option)
@@ -295,10 +294,10 @@ def generate_question(question):
 
 def check_answer(question, user_input):
   ''' returns true if input is the same as answer'''
-    letter = user_input.strip().upper()
-    if "." in letter:
-        letter = letter.split(".", 1)[0]
-    return letter == question["answer"].strip().upper()
+  letter = user_input.strip().upper()
+  if "." in letter:
+      letter = letter.split(".", 1)[0]
+  return letter == question["answer"].strip().upper()
 
 def calculate_score(results):
   ''' calculates correct, total and percent right from results '''
@@ -311,14 +310,13 @@ def calculate_score(results):
 
 def suggest_alternative(question, user_input):
   ''' gives a hint to the correct answer'''
-choice = user_input.strip().upper().split(".", 1)[0]  
-correct = question['answer'].strip().upper()
-options = question['options']
-
-  if choice not in options:
-    return f'Try picking a letter from your list of options'
-  if options.index(choice) < options.index(correct):
-    return f'Not quite the answer comes after {choice}'
+  choice = user_input.strip().upper().split(".", 1)[0]  
+  correct = question['answer'].strip().upper()
+  
+  if choice not in ['A', 'B', 'C', 'D', 'E']:
+      return f'Try picking a letter from your list of options'
+  if choice < correct):
+      return f'Not quite the answer comes after {choice}'
   return f'Not quite the answer comes before {choice}'
 
 def run_quiz(quiz_data, num_question=5):
@@ -332,7 +330,7 @@ def run_quiz(quiz_data, num_question=5):
 
         while True:
             answer = input("Your answer: ")
-            choice = answer.strip().upper()
+            choice = answer.strip().upper().split('.', 1)[0]
             valid_choices = [
                 option.split(".", 1)[0].strip()
                 for option in question["options"]
