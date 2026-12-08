@@ -63,10 +63,25 @@ def test_display_summary(capsys):
   assert"Incorrect answers: 1" in captured.out
   assert"Percentage: 80.0 %" in captured.out
   assert"Great job!" in captured.out
+  
+def test_generate_question():
+  q =  QUIZ_DATA[0]
+  question, options = generate_question(q)
+  assert question == q["question"]
+  assert options == q["options"]
+  
+def test_check_answer():
+  q = QUIZ_DATA[0]
+  assert check_answer(q, 'A') == True
+  assert check_answer(q, 'a') == True
+  assert check_answer(q, ' A') == True
+  assert check_answer(q, 'A.') == True
+  assert check_answer(q, 'A. refundable') == True
 
-def test_generate_question:
-
-def test_check_answer:
+  assert check_answer(q, 'B') == False
+  assert check_answer(q, 'c') == False
+  assert check_answer(q, ' D') == False
+  assert check_answer(q, '') == False
 
 def test_calculate_score():
   assert calculate_score([]) == (0, 0, 0)
@@ -75,9 +90,14 @@ def test_calculate_score():
   assert calculate_score([False, False]) == (0, 2, 0)
   assert calculate_score([False, True, True]) == (2, 3, 67)
 
-def test_suggest_alternative:
+def test_suggest_alternative():
+  q = QUIZ_DATA[4]
+  assert suggest_alternative(q, "B") == None
+  assert suggest_alternative(q, "A") == 
+  assert suggest_alternative(q, "M") ==
+  assert suggest_alternative(q, "C") == 
 
-def test_run_quiz:
+def test_run_quiz():
    
   
 
