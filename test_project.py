@@ -65,12 +65,14 @@ def test_display_summary(capsys):
   assert"Great job!" in captured.out
   
 def test_generate_question():
+  ''' check if questions and options from dict is displayed'''
   q =  QUIZ_DATA[0]
   question, options = generate_question(q)
   assert question == q["question"]
   assert options == q["options"]
   
 def test_check_answer():
+  ''' check if user answer give correct output'''
   q = QUIZ_DATA[0]
   assert check_answer(q, 'A') == True
   assert check_answer(q, 'a') == True
@@ -84,6 +86,7 @@ def test_check_answer():
   assert check_answer(q, '') == False
 
 def test_calculate_score():
+  ''' check if user results are recorded and score, total and percent is calculated correctly'''
   assert calculate_score([]) == (0, 0, 0)
   assert calculate_score([True, True, True]) == (3, 3, 100)
   assert calculate_score([True, False, True, False]) == (2, 4, 50)
@@ -91,13 +94,24 @@ def test_calculate_score():
   assert calculate_score([False, True, True]) == (2, 3, 67)
 
 def test_suggest_alternative():
+  ''' check if output is correct for user's answer '''
   q = QUIZ_DATA[4]
   assert suggest_alternative(q, "B") == None
   assert suggest_alternative(q, "A") == 'Not quite the answer comes before B'
   assert suggest_alternative(q, "M") == 'Try picking a letter from your list of options'
   assert suggest_alternative(q, "C") == 'Not quite the answer comes after B'
 
-def test_run_quiz():
+def test_run_quiz(monkeypatch, capsys):
+  ''' check if function runs as excepted with other functions'''
+  answers = inter(["A", "B", "C", "D", "E"])
+  monkeypatch.setattr("builtins.input", lambda _: next(answers))
+
+  run_quiz()
+
+  output = capsys.readouterrr().out
+  assert "Total questions:" in output
+  assert "Correct answers:" in output
+  assert ""
 
 
 
