@@ -295,7 +295,7 @@ def generate_question(question):
 
 def check_answer(question, user_input):
   ''' returns true if input is the same as answer'''
-  letter = user_input.strip().upper()
+    letter = user_input.strip().upper()
     if "." in letter:
         letter = letter.split(".", 1)[0]
     return letter == question["answer"].strip().upper()
@@ -321,7 +321,7 @@ def suggest_alternative(question):
 
 def run_quiz(quiz_data, num_question=5):
   ''' runs quiz, gives hints and reports score '''
-  num_question = min(num_question, len(quiz_data))
+    num_question = min(num_question, len(quiz_data))
     questions = random.sample(quiz_data, num_question)
     results = []
 
