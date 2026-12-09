@@ -192,7 +192,8 @@ def display_summary(score, total):
     print("Incorrect answers:",total-score)
     print("Percentage:",round(percentage,2),"%")
     print("Feedback:", get_feedback(score, total))
-    
+
+
 QUIZ_DATA = [
   {
     "question": "What bin does a plastic water bottle go into?",
@@ -287,7 +288,7 @@ QUIZ_DATA = [
 ]
 
 def generate_question(question):
-  ''' displays question from dict and returns'''
+  ''' displays question dict from list and returns'''
   print(question["question"])
   for option in question["options"]:
     print(" " + option)
@@ -300,57 +301,53 @@ def check_answer(question, user_input):
       letter = letter.split(".", 1)[0]
   return letter == question["answer"].strip().upper()
 
-def calculate_score(results):
+def calculate_score(count):
   ''' calculates correct, total and percent right from results '''
-  total = len(results)
-  correct = sum(1 for r in results if r)
-  if total == 0:
-    return correct, total, 0
-  percent = round(correct / total * 100, 1)
-  return correct, total, percent
+  total = 5
+  percent = round(count / total * 100, 1)
+  return {'count': count, 'total' :total, 'percent' :percent}
 
 def suggest_alternative(question, user_input):
   ''' gives a hint to the correct answer'''
-  choice = user_input.strip().upper().split(".", 1)[0]  
+  choice = user_input.strip().upper().split(".", 1)[0]
   correct = question['answer'].strip().upper()
   
   if choice not in ['A', 'B', 'C', 'D', 'E']:
-      return f'Try picking a letter from your list of options'
+      print(f'Try picking a letter from your list of options')
   if choice < correct:
-      return f'Not quite the answer comes after {choice}'
-  return f'Not quite the answer comes before {choice}'
+      print(f'Not quite the answer comes after {choice}')
+  print(f'Not quite the answer comes before {choice}')
 
 def run_quiz(QUIZ_DATA, num_question=5):
     ''' runs quiz, gives hints and reports score '''
     num_question = min(num_question, len(QUIZ_DATA))
     questions = random.sample(QUIZ_DATA, num_question)
     results = []
+    count = 0
 
     for question in questions:
         generate_question(question)
 
-        while True:
-            answer = input("Your answer: ")
-            choice = answer.strip().upper().split('.', 1)[0]
-            valid_choices = [
-                option.split(".", 1)[0].strip()
-                for option in question["options"]
-            ]
+        answer = input("Your answer: ")
+        answer_bool = check_answer(question, answer)
+        if answer_bool is True:
+           count = count + 1
+           print("Great job!")
+        if answer_bool is False:
+            suggest_alternative(question, answer)
+            answer = input("Guess again: ")
+            answer_bool = check_answer(question, answer)
+            if answer_bool is True:
+                count = count + 1
+                print("Great job!")
+            if answer_bool is False:
+                print(f"Correct answer was {question['answer']}")
 
-            if validate_choice(choice, valid_choices):
-                break
-            print("Please enter a valid letter.")
 
-        correct = check_answer(question, answer)
-        results.append(correct)
-
-        if not correct:
-            print(suggest_alternative(question, answer))
-
-    correct, total, percent = calculate_score(results)
-    print(f"You got {correct} out of {total} ({percent:.1f}%).")
-    display_summary(correct, total)
-    return results
+        
+    final_score= calculate_score(count)
+    print(f"You got {final_score['count']} out of {final_score['total']} ({final_score['percent']:.1f}%).")
+    return final_score
 
 
 def main():
