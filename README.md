@@ -63,3 +63,7 @@ https://www.python.org/
 
 https://www.learnpython.org/
 
+App generated using Google AI Studio
+
+https://www.kamloops.ca/city-services/recycling-garbage-organics
+
