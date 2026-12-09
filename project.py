@@ -320,7 +320,7 @@ def suggest_alternative(question, user_input):
   return f'Not quite the answer comes before {choice}'
 
 def run_quiz(QUIZ_DATA, num_question=5):
-  ''' runs quiz, gives hints and reports score '''
+    ''' runs quiz, gives hints and reports score '''
     num_question = min(num_question, len(QUIZ_DATA))
     questions = random.sample(QUIZ_DATA, num_question)
     results = []
