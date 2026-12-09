@@ -2,7 +2,7 @@
 
 #### Interactive app: https://ai.studio/apps/a48b2d91-fdcd-40cf-96d6-102bc2dcadbe
 #### Team 9: Makayla, Luke, Malik - COMP 1110, Fall 2026
-#### Repository: "Insert Github url here"
+#### Repository: https://github.com/makaylasheehan/comp1110
 
 ## Description
 What the project does, and for whom. Several paragraphs. 
