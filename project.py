@@ -313,7 +313,7 @@ def suggest_alternative(question, user_input):
   correct = question['answer'].strip().upper()
   
   if choice not in ['A', 'B', 'C', 'D', 'E']:
-      print(f'Try picking a letter from your list of options')
+      print('Try picking a letter from your list of options')
   if choice < correct:
       print(f'Not quite the answer comes after {choice}')
   print(f'Not quite the answer comes before {choice}')
