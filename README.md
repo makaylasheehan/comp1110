@@ -18,8 +18,8 @@ Contains the complete ITEMS dictionary containing 30 items paired with the items
 
 For the quiz portion, there is a dictionary of multiple choice questions for the quiz (18 to be exact) including the answers for each, a generate_question function that pulls a question from the dictionary and returns it, check_answer that takes the user input strips it to just the letter and compares that to the answer and returns true or false, calculate_score function that looks at the results dictionary and returns how many questions correct how many questions asked and the percentage of questions answered correctly, suggest_alternative function takes the user's answer and gives suggestions on answer format and hints to what letter the answer is and a run_quiz function that combines that functions listed above takes the user's answer then after 5 question gives a summery of the results of the quiz
 
-test_project.py - what each check tests.
-Contains one test for each of the 4 functions written by Luke, test_normalize_item(), test_get_category(), test_find_item(), and test_get_category(). These tests check for capital letters, unnecessary spaces, as well as for items that may not be in the dictionary. 
+
+Contains one test for each of the 4 functions written by Luke, test_normalize_item(), test_get_category(), test_find_item(), and test_get_disposal_tip(). These tests check for capital letters, unnecessary spaces, as well as for items that may not be in the dictionary. 
 
 Contains a test for 4 functions written by Makayla. test_generate_question checks if questions and options from QUIZ_DATA is displayed, test_check_answer checks if user answer gives the correct output, test_calculate_score checks if user results are recorded and score, total and percent is calculated correctly, test_suggest_alternative checks if output is correct for user's answer.
 
