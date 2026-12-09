@@ -351,15 +351,25 @@ def run_quiz(QUIZ_DATA, num_question=5):
     display_summary(correct, total)
     return results
 
+
 def main():
-    """Let the user look up an item, take the quiz, or exit."""
+    """Let the user look up an item, view categories, take the quiz, review results, or exit."""
+    score = 0
+    total = 0
+
     while True:
         print("\n--- Waste Sorting Helper ---")
         print("1. Look up an item's disposal information")
         print("2. Take the quiz")
-        print("3. Exit")
+        print("3. View waste categories")
+        print("4. Review quiz results")
+        print("5. Exit")
 
         choice = input("Choose an option: ").strip()
+
+        if not validate_choice(choice, ["1", "2", "3", "4", "5"]):
+            print("Please choose a number from 1 to 5.")
+            continue
 
         if choice == "1":
             item_name = input("Enter the item name: ")
@@ -372,14 +382,22 @@ def main():
                 print("Tip:", item["tip"])
 
         elif choice == "2":
-            run_quiz(QUIZ_DATA)
+            results = run_quiz(QUIZ_DATA)
+            score, total, percent = calculate_score(results)
 
         elif choice == "3":
+            print("\n--- Waste Categories ---")
+            categories = sorted(set(item["category"] for item in ITEMS.values()))
+
+            for category in categories:
+                print(category.capitalize())
+
+        elif choice == "4":
+            display_summary(score, total)
+
+        elif choice == "5":
             print("Goodbye!")
             break
-
-        else:
-            print("Please choose 1, 2, or 3.")
 
 
 if __name__ == "__main__":
