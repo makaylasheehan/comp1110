@@ -57,5 +57,9 @@ Makayla - generate_question(), check_answer(), calculate_score(), suggest_altern
 Malik - validate_choice(), get_feedback(), display_summary(), corresponding pytest tests, and main menu integration.
 
 ## Sources
-Any external code, tutorial, or documentation you drew on, and where it is used.
+Course notes and assignments.
+
+https://www.python.org/
+
+https://www.learnpython.org/
 
