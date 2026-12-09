@@ -5,7 +5,11 @@
 #### Repository: https://github.com/makaylasheehan/comp1110
 
 ## Description
-What the project does, and for whom. Several paragraphs. 
+EcoSort is an app created using python to aid users in deciding how to properly dispose of their waste such as food, packaging, bottles, scraps, recyclables, compostables, and other garbage. This is an important topic to touch on since contaminating recyclables or sending recyclables to a landfill are prominent issues in the world in terms of waste management and conservation. 
+
+Users can input their item, search the dictionary, view the waste categories, take an interactive quiz and review their results. When searching for an item, its corresponding waste category will be displayed which is taken from the dictionary of 30 items that was created to cover the most important, common or useful items. A short sentence or two tip will also be displayed to the user to ensure they are able to successfully dispose of their waste with any special instructions such as rinsing out a milk carton. Items are not sensitive to capital letters or spaces and unknown items do not crash the system, instead a polite message is displayed. 
+
+The interactive quiz asks questions based on sorting, will check each answer, gives a hint for any wrong answers, and returns a score with feedback at the end. EcoSort is specifically aimed towards TRU students as it used the TRU waste sorting bins as well as the City of Kamloops Waste Management website to use the most reliable guidance for those in Kamloops attending TRU. 
 
 ## The files
 project.py - what main() does, and what each of your functions is for.
