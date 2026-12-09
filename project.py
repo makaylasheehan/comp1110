@@ -1,3 +1,5 @@
+import random
+
 ITEMS = {
   "plastic water bottle": {
     "category": "refundable",
@@ -49,7 +51,7 @@ ITEMS = {
   },
   "paper napkins": {
     "category": "compost",
-    "tip": "Most napkins can go in compost rather then garbage."
+    "tip": "Most napkins can go in compost rather than garbage."
   },
   "leftover food": {
     "category": "compost",
@@ -191,7 +193,6 @@ def display_summary(score, total):
     print("Percentage:",round(percentage,2),"%")
     print("Feedback:", get_feedback(score, total))
     
-import random
 QUIZ_DATA = [
   {
     "question": "What bin does a plastic water bottle go into?",
