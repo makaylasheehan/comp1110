@@ -23,9 +23,8 @@ Contains one test for each of the 4 functions written by Luke, test_normalize_it
 
 Contains a test for 4 functions written by Makayla. test_generate_question checks if questions and options from QUIZ_DATA is displayed, test_check_answer checks if user answer gives the correct output, test_calculate_score checks if user results are recorded and score, total and percent is calculated correctly, test_suggest_alternative checks if output is correct for user's answer.
 
-requirements.txt - which libraries, and why you need them.
-Contains a message stating that no external libraries were needed, and only the standard python library was used.
-data/ - what is in it and where it came from.
+No external libraries were used, only the standard python library. 
+
 
 ## Design decisions
 Why a dictionary here, why a list there, what you tried first and abandoned.
