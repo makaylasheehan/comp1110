@@ -49,7 +49,7 @@ What it does not handle yet. Saying so scores better than staying quiet about it
 Since a dictionary or any type of list for that matter is limited to the amount of items you add to it, any items that may not be as common or are more specific do not appear in the database. We took items from the City of Kamloops waste management website that we thought to be the most useful, but due to the shear amount of possible items, there are some that will return "None" to the user. 
 
 ## Individual contributions
-Name - which functions they wrote
+
 Luke - normalize_item(), find_item(), get_category(), get_disposal_tip(), and the ITEMS dictionary. 
 
 Makayla - generate_question(), check_answer(), calculate_score(), suggest_alternative(), run_quiz and QUIZ_DATA dictionary
