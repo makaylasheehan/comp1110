@@ -315,7 +315,7 @@ def suggest_alternative(question, user_input):
   
   if choice not in ['A', 'B', 'C', 'D', 'E']:
       return f'Try picking a letter from your list of options'
-  if choice < correct):
+  if choice < correct:
       return f'Not quite the answer comes after {choice}'
   return f'Not quite the answer comes before {choice}'
 
