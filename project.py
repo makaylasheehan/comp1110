@@ -316,7 +316,8 @@ def suggest_alternative(question, user_input):
       print('Try picking a letter from your list of options')
   if choice < correct:
       print(f'Not quite the answer comes after {choice}')
-  print(f'Not quite the answer comes before {choice}')
+  else:
+    print(f'Not quite the answer comes before {choice}')
 
 def run_quiz(QUIZ_DATA, num_question=5):
     ''' runs quiz, gives hints and reports score '''
