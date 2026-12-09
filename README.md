@@ -1,6 +1,6 @@
 # EcoSort
 
-#### Interactive app: "Insert app link here"
+#### Interactive app: https://ai.studio/apps/a48b2d91-fdcd-40cf-96d6-102bc2dcadbe
 #### Team 9: Makayla, Luke, Malik - COMP 1110, Fall 2026
 #### Repository: "Insert Github url here"
 
